@@ -1,5 +1,8 @@
 # Release Notes
 
+## 1.6.1 (12-11-2026)
+- fix: product page no longer shows Sold Out or hides Add to Cart when the availability request fails or returns empty data; shows a short notice instead (also cart edit modal)
+
 ## 1.6.0 (08-24-2026)
 - feat: backorder & stock messaging on PDP, cart, cart drawer and account order details (#5)
 - feat: Featured Promotions callout on product cards, list items and PDP, with theme settings to toggle it and set its colors (#6)
